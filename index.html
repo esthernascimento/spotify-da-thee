@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Clone do Spotify: busque seus artistas favoritos.">
+  <title>Spotify</title>
+
+  <link rel="icon" href="./src/assets/icons/favicon.png" type="image/png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+  <aside class="barra-lateral">
+    <nav class="navegacao-principal" aria-label="Menu principal">
+      <a class="logo" href="./">
+        <img src="./src/assets/icons/logo-spotify.png" alt="Spotify">
+      </a>
+      <ul>
+        <li>
+          <button class="item-navegacao ativo" data-acao="inicio">
+            <i class="fas fa-home" aria-hidden="true"></i>
+            <span>Início</span>
+          </button>
+        </li>
+        <li>
+          <button class="item-navegacao" data-acao="buscar">
+            <i class="fas fa-search" aria-hidden="true"></i>
+            <span>Buscar</span>
+          </button>
+        </li>
+      </ul>
+    </nav>
+
+    <section class="biblioteca" aria-label="Sua biblioteca">
+      <div class="biblioteca-topo">
+        <button class="botao-biblioteca">
+          <i class="fas fa-book" aria-hidden="true"></i>
+          <span>Sua biblioteca</span>
+        </button>
+        <button class="botao-icone" aria-label="Criar playlist">
+          <i class="fas fa-plus" aria-hidden="true"></i>
+        </button>
+      </div>
+
+      <div class="cartao-convite">
+        <p class="convite-titulo">Crie sua primeira playlist</p>
+        <p class="convite-texto">É fácil, vamos te ajudar.</p>
+        <button class="botao-branco">Criar playlist</button>
+      </div>
+
+      <div class="rodape-barra">
+        <a href="#">Cookies</a>
+        <button class="botao-idioma">
+          <i class="fas fa-globe" aria-hidden="true"></i>
+          <span>Português do Brasil</span>
+        </button>
+      </div>
+    </section>
+  </aside>
+
+  <main class="conteudo">
+    <header class="cabecalho">
+      <button class="botao-circular" id="botao-voltar" aria-label="Voltar ao início">
+        <img src="./src/assets/icons/small-left.png" alt="">
+      </button>
+
+      <label class="campo-busca">
+        <img src="./src/assets/icons/search.png" alt="" aria-hidden="true">
+        <span class="sr-only">Buscar artistas</span>
+        <input id="campo-busca" type="search" maxlength="80" placeholder="O que você quer ouvir?" autocomplete="off">
+      </label>
+
+      <div class="acoes-cabecalho">
+        <button class="botao-texto">Inscreva-se</button>
+        <button class="botao-branco">Entrar</button>
+      </div>
+    </header>
+
+    <!-- INÍCIO -->
+    <section id="secao-inicio" class="secao">
+      <h1 id="saudacao">Boas-vindas</h1>
+      <h2 class="titulo-secao">Navegar por todas as seções</h2>
+
+      <div class="grade-categorias">
+        <div class="cartao-categoria" style="background-color: #006450">
+          <span>Boas festas</span>
+          <img src="./src/assets/playlist/1.jpeg" alt="">
+        </div>
+        <div class="cartao-categoria" style="background-color: #8400e7">
+          <span>Feitos para você</span>
+          <img src="./src/assets/playlist/2.png" alt="">
+        </div>
+        <div class="cartao-categoria" style="background-color: #1e3264">
+          <span>Lançamentos</span>
+          <img src="./src/assets/playlist/3.jpeg" alt="">
+        </div>
+        <div class="cartao-categoria" style="background-color: #8c1932">
+          <span>Creators</span>
+          <img src="./src/assets/playlist/4.jpeg" alt="">
+        </div>
+        <div class="cartao-categoria" style="background-color: #e8115b">
+          <span>Para treinar</span>
+          <img src="./src/assets/playlist/5.jpeg" alt="">
+        </div>
+        <div class="cartao-categoria" style="background-color: #537aa1">
+          <span>Podcasts</span>
+          <img src="./src/assets/playlist/6.jpeg" alt="">
+        </div>
+        <div class="cartao-categoria" style="background-color: #8e66ac">
+          <span>Sertanejo</span>
+          <img src="./src/assets/playlist/7.jpeg" alt="">
+        </div>
+        <div class="cartao-categoria" style="background-color: #148a08">
+          <span>Samba e pagode</span>
+          <img src="./src/assets/playlist/8.jpeg" alt="">
+        </div>
+        <div class="cartao-categoria" style="background-color: #1e3264">
+          <span>Funk</span>
+          <img src="./src/assets/playlist/9.jpeg" alt="">
+        </div>
+        <div class="cartao-categoria" style="background-color: #e91429">
+          <span>MPB</span>
+          <img src="./src/assets/playlist/10.jpeg" alt="">
+        </div>
+        <div class="cartao-categoria" style="background-color: #503750">
+          <span>Rock</span>
+          <img src="./src/assets/playlist/11.jpeg" alt="">
+        </div>
+        <div class="cartao-categoria" style="background-color: #d84000">
+          <span>Hip Hop</span>
+          <img src="./src/assets/playlist/12.jpeg" alt="">
+        </div>
+        <div class="cartao-categoria" style="background-color: #ba5d07">
+          <span>Indie</span>
+          <img src="./src/assets/playlist/13.jpeg" alt="">
+        </div>
+        <div class="cartao-categoria" style="background-color: #001e50">
+          <span>Relax</span>
+          <img src="./src/assets/playlist/14.jpeg" alt="">
+        </div>
+        <div class="cartao-categoria" style="background-color: #3c1e50">
+          <span>Música Latina</span>
+          <img src="./src/assets/playlist/15.jpeg" alt="">
+        </div>
+      </div>
+    </section>
+
+    <!-- RESULTADOS DA BUSCA -->
+    <section id="secao-resultados" class="secao oculto" aria-live="polite">
+      <h2 class="titulo-secao" id="titulo-resultados"></h2>
+      <p id="mensagem" class="mensagem" hidden></p>
+      <div id="grade-artistas" class="grade-artistas"></div>
+    </section>
+  </main>
+
+  <footer class="faixa-premium">
+    <div>
+      <p class="premium-titulo">Testar o Premium de graça</p>
+      <p class="premium-texto">
+        Inscreva-se para curtir música ilimitada e podcasts só com alguns anúncios.
+        Não precisa de cartão de crédito.
+      </p>
+    </div>
+    <button class="botao-premium" type="button">Inscreva-se grátis</button>
+  </footer>
+
+  <script src="./js/script.js"></script>
+</body>
+</html>

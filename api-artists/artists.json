@@ -1,0 +1,604 @@
+{
+  "artists": [
+    {
+      "id": 1,
+      "name": "Foo Fighters",
+      "genre": "Rock",
+      "urlImg": "https://i.scdn.co/image/ab67616100005174c884df599abc793c116cdf15"
+    },
+    {
+      "id": 2,
+      "name": "Michael Jackson",
+      "genre": "Pop",
+      "urlImg": "https://i.scdn.co/image/ab676161000051740e08ea2c4d6789fbf5cbe0aa"
+    },
+    {
+      "id": 3,
+      "name": "Emicida",
+      "genre": "Hip Hop",
+      "urlImg": "https://i.scdn.co/image/ab67616100005174908b4b4bc90e1518b68b4068"
+    },
+    {
+      "id": 4,
+      "name": "Chitãozinho e Xororó",
+      "genre": "Sertanejo",
+      "urlImg": "https://i.scdn.co/image/ab676161000051744606c59411c57f7b49588be4"
+    },
+    {
+      "id": 5,
+      "name": "Mc Coringa",
+      "genre": "Funk",
+      "urlImg": "https://i.scdn.co/image/ab67616d00001e02fe8f6dd361ad0f12b88c7f56"
+    },
+    {
+      "id": 6,
+      "name": "Arlindo Cruz",
+      "genre": "Samba",
+      "urlImg": "https://i.scdn.co/image/ab67616100005174181873f93056642d7b340839"
+    },
+    {
+      "id": 7,
+      "name": "Caetano Veloso",
+      "genre": "MPB",
+      "urlImg": "https://i.scdn.co/image/ab67616100005174e98de50f36cf1aa4bf047757"
+    },
+    {
+      "id": 8,
+      "name": "Legião Urbana",
+      "genre": "Rock",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/27331b5535cf5a8fd0cece324c201a18/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 9,
+      "name": "Tim Maia",
+      "genre": "Soul",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/fa32f3688e3b5901b7588020b0377623/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 10,
+      "name": "Gilberto Gil",
+      "genre": "MPB",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/1155049990857b7e5260f2f99a2d48dd/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 11,
+      "name": "Djavan",
+      "genre": "MPB",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/23662f5c0bcf47b301440545d88a663a/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 12,
+      "name": "Racionais MC's",
+      "genre": "Hip Hop",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/eb2451cb8d2eefe925a8ecffc8ff5e55/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 13,
+      "name": "Marília Mendonça",
+      "genre": "Sertanejo",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/1ee9d64e22df6a19b21698995ae90fdf/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 14,
+      "name": "Anitta",
+      "genre": "Pop",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/e874033338b645f174694ba024a14557/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 15,
+      "name": "Zeca Pagodinho",
+      "genre": "Samba",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/fbd6ab3d5d3ec7d7a94d7ba406b01161/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 16,
+      "name": "Queen",
+      "genre": "Rock",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/71eeb9e2eeb375df35a3c0654a5a01ab/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 17,
+      "name": "Adele",
+      "genre": "Pop",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/e5fc443d2abc03b487234ba4de65a001/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 18,
+      "name": "Tom Jobim",
+      "genre": "Bossa Nova",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/be6220cc48b55d94ea89de4ff8294d44/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 19,
+      "name": "Elis Regina",
+      "genre": "MPB",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/b9377490cd1ffe5284b0851ae81758fe/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 20,
+      "name": "Luiz Gonzaga",
+      "genre": "Forró",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/a1835b82bd824aa7fb640f8dc5665e6f/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 21,
+      "name": "Beyoncé",
+      "genre": "Pop",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/0aa9d669be4e7310b8647afae37ffaab/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 22,
+      "name": "Bruno Mars",
+      "genre": "Pop",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/90f0b5b11df4f87ee878f38569b5995b/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 23,
+      "name": "Ed Sheeran",
+      "genre": "Pop",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/d6bb84390641d8ae9118228d9544e53d/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 24,
+      "name": "Dua Lipa",
+      "genre": "Pop",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/877872aaf75694f11d53c318700ab2b5/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 25,
+      "name": "Coldplay",
+      "genre": "Rock",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/3087954bca22f306324912e5ac8375c3/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 26,
+      "name": "Led Zeppelin",
+      "genre": "Rock",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/2cf138b96a63da677ac6fb79846607c8/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 27,
+      "name": "Pink Floyd",
+      "genre": "Rock",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/0aaad29662a33e33350f999d6b26e517/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 28,
+      "name": "The Beatles",
+      "genre": "Rock",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/16925ed8f96eb621ecd56c2c8ba3da6e/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 29,
+      "name": "Nirvana",
+      "genre": "Rock",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/3ec5542ff520ee74e2befdaba32ef2ef/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 30,
+      "name": "Tribalistas",
+      "genre": "MPB",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/b61896fd2d76a9358351d60ed85a1ba7/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 31,
+      "name": "Maria Bethânia",
+      "genre": "MPB",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/ff4c673a3d8b6b5edd5f2b6733bd8b00/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 32,
+      "name": "Chico Buarque",
+      "genre": "MPB",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/56ccee0a0c8b389c4cec3691a4f3df4f/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 33,
+      "name": "Jorge Ben Jor",
+      "genre": "Samba",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/286f47429fd6072dc1a4c4203e373f9f/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 34,
+      "name": "Cartola",
+      "genre": "Samba",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/5ebfdc1f8b3c7b5d390866dcddcfda70/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 35,
+      "name": "Alcione",
+      "genre": "Samba",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/a3d3b2fc9ed4ec003bb55e665329cfdd/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 36,
+      "name": "Thiaguinho",
+      "genre": "Pagode",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/c6ae13c05e6c9bb57871cad34f0b247d/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 37,
+      "name": "Grupo Revelação",
+      "genre": "Pagode",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/0aefc0ad974e9cb155112e48d7e55f2c/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 38,
+      "name": "Henrique & Juliano",
+      "genre": "Sertanejo",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/07d9569de7853f97a09a4a42d78412e2/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 39,
+      "name": "Gusttavo Lima",
+      "genre": "Sertanejo",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/0954d544bbd4183580375545145decd7/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 40,
+      "name": "Jorge & Mateus",
+      "genre": "Sertanejo",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/46bf72b87250439262cc168d8fdcd240/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 41,
+      "name": "Luan Santana",
+      "genre": "Sertanejo",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/fe36019cf4c09a43369a80355953cb70/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 42,
+      "name": "MC Kevinho",
+      "genre": "Funk",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/3549481bbfd3415ba247b411eea2f8d0/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 43,
+      "name": "Ludmilla",
+      "genre": "Funk",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/e1e8677a5cdb05b73f3630ea8378f5a7/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 44,
+      "name": "MC Livinho",
+      "genre": "Funk",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/7fe045096af76e214c82aeefaebc4683/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 45,
+      "name": "Chet Baker",
+      "genre": "Jazz",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/1db6e0b95901b33157683a092b3ab247/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 46,
+      "name": "Miles Davis",
+      "genre": "Jazz",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/8d13c0527064ba50cf0d0873f4f574dc/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 47,
+      "name": "Bob Marley",
+      "genre": "Reggae",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/c8241e15efdefa9465c7b470643efb3b/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 48,
+      "name": "Jorge Aragão",
+      "genre": "Samba",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/ad27b83ab30be1133e22feb82f972dae/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 49,
+      "name": "Daft Punk",
+      "genre": "Eletrônica",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/638e69b9caaf9f9f3f8826febea7b543/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 50,
+      "name": "Vanessa da Mata",
+      "genre": "MPB",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/563ef1c9c34a3cd0af85ad218aebfa80/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 51,
+      "name": "Raul Seixas",
+      "genre": "Rock",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/45227e89713b0c240f00c4ab33cadf2d/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 52,
+      "name": "Titãs",
+      "genre": "Rock",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/88d6b914b1667b49742d46b8d8f5857e/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 53,
+      "name": "Os Paralamas do Sucesso",
+      "genre": "Rock",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/8cbe2ad4999e9876facf57b0c09460f6/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 54,
+      "name": "Engenheiros do Hawaii",
+      "genre": "Rock",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/e6f0dddce3345653328f1ba7d9ddb7bc/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 55,
+      "name": "Capital Inicial",
+      "genre": "Rock",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/e2d2b6ea1aeceaeae3af1e7eccb0e121/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 56,
+      "name": "Barão Vermelho",
+      "genre": "Rock",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/99312c33809df020ea107e955db04798/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 57,
+      "name": "Kiss",
+      "genre": "Rock",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/d841e3ff7379c9272005e53f1c46f5b9/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 58,
+      "name": "Guns N' Roses",
+      "genre": "Rock",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/c62989722e38d7a2ab18afde3c19bc5c/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 59,
+      "name": "AC/DC",
+      "genre": "Rock",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/7dbc950be70f997ba0cd2b39de7f2aa7/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 60,
+      "name": "Red Hot Chili Peppers",
+      "genre": "Rock",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/238f5524a401dfdd5cac685f0f7989bd/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 61,
+      "name": "Linkin Park",
+      "genre": "Rock",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/4886905210739af3438990897bad3a98/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 62,
+      "name": "Metallica",
+      "genre": "Rock",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/056578a9c2007f69ce198c81875eca41/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 63,
+      "name": "The Rolling Stones",
+      "genre": "Rock",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/cac467bef484959b4ad503c4cb7ef83d/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 64,
+      "name": "Lulu Santos",
+      "genre": "Pop",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/f60bb317cbbba6d66fc2e142978367ab/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 65,
+      "name": "Rita Lee",
+      "genre": "Rock",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/2b9eb426cdeed34a65b0f02ffd163b90/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 66,
+      "name": "Madonna",
+      "genre": "Pop",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/62896581ffe80588d00fdf89667adb02/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 67,
+      "name": "Lady Gaga",
+      "genre": "Pop",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/7565262f7661b0d762621a8d69ba6f49/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 68,
+      "name": "Taylor Swift",
+      "genre": "Pop",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/cc2495870fe1a792ad0cdb05501ad5ec/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 69,
+      "name": "Rihanna",
+      "genre": "Pop",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/b78cdc205fae2641b89208e78b30e1b3/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 70,
+      "name": "Ariana Grande",
+      "genre": "Pop",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/721d8fab84b315502de422b8d0901509/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 71,
+      "name": "Billie Eilish",
+      "genre": "Pop",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/8eab1a9a644889aabaca1e193e05f984/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 72,
+      "name": "Elton John",
+      "genre": "Pop",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/38ac9f6685f8d07d9528d41503bf450f/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 73,
+      "name": "Criolo",
+      "genre": "Hip Hop",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/6bc58b4567691714ce5074711b955105/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 74,
+      "name": "Projota",
+      "genre": "Hip Hop",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/f1a1d244b6f24db5d93dbcb9f3318f44/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 75,
+      "name": "Djonga",
+      "genre": "Hip Hop",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/a685bd7ab1fd1234b7b420c59ca5be4f/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 76,
+      "name": "Marcelo D2",
+      "genre": "Hip Hop",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/90069d0701c6a882c42ce5341cb20f23/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 77,
+      "name": "Eminem",
+      "genre": "Hip Hop",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/0f30bbd33a680030054af004d698d6ac/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 78,
+      "name": "Kendrick Lamar",
+      "genre": "Hip Hop",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/be0a7c550567f4af0ed202d7235b74d6/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 79,
+      "name": "Jay-Z",
+      "genre": "Hip Hop",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/a59aabd18e84d732ce3b9f6f5c4e5f50/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 80,
+      "name": "Zezé Di Camargo & Luciano",
+      "genre": "Sertanejo",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/4294bf3f97efbb0e7cbdd4dd2b6dca5b/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 81,
+      "name": "Bruno & Marrone",
+      "genre": "Sertanejo",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/e2084cadc4b3f49291f4af3485665e39/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 82,
+      "name": "Simone & Simaria",
+      "genre": "Sertanejo",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/077a8e990eeedb81c466a247010289c1/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 83,
+      "name": "Michel Teló",
+      "genre": "Sertanejo",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/d7a4dd1b06939c97facba29eec6aaab7/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 84,
+      "name": "Ivete Sangalo",
+      "genre": "Axé",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/8be52d83f5599c91b081cfaff1e385cb/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 85,
+      "name": "Psirico",
+      "genre": "Axé",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/82a3ed3568c53f363c1c1436a1409eab/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 86,
+      "name": "Harmonia do Samba",
+      "genre": "Pagode",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/d7a6440f48d0a2828ec78ad1766444d3/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 87,
+      "name": "Péricles",
+      "genre": "Pagode",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/0d8a06b1bc730f40daefaa7e277a460e/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 88,
+      "name": "Alexandre Pires",
+      "genre": "Pagode",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/a1732f53cfa3705170b1e7a1cde1da31/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 89,
+      "name": "Sorriso Maroto",
+      "genre": "Pagode",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/d6273fd500516ee995225791c62adf36/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 90,
+      "name": "Gal Costa",
+      "genre": "MPB",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/773aebc21497a9feccd1fe041b546ec2/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 91,
+      "name": "Milton Nascimento",
+      "genre": "MPB",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/8c21142f1b02a3d1350fe1d399a73bbd/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 92,
+      "name": "Ney Matogrosso",
+      "genre": "MPB",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/cd7db0889c8562cfe981470fdfeb3131/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 93,
+      "name": "Marisa Monte",
+      "genre": "MPB",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/4da4e950a642d21a32c0d6ae32d31c4d/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 94,
+      "name": "Lenine",
+      "genre": "MPB",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/403e8885e744cb19820accce6a2ed989/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 95,
+      "name": "Nando Reis",
+      "genre": "Rock",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/983a8c93b33713a41c0539df99456131/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 96,
+      "name": "Stevie Wonder",
+      "genre": "Soul",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/b8138428e7b0ce78843106b4b83d4e77/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 97,
+      "name": "Marvin Gaye",
+      "genre": "Soul",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/149cf44d269d34d3277b97ea1b907366/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 98,
+      "name": "Aretha Franklin",
+      "genre": "Soul",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/4453648f7e780028c2be766b21474223/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 99,
+      "name": "João Gilberto",
+      "genre": "Bossa Nova",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/ac7e3b4bbe8bdf91fbce39978e82956c/500x500-000000-80-0-0.jpg"
+    },
+    {
+      "id": 100,
+      "name": "Vinicius de Moraes",
+      "genre": "Bossa Nova",
+      "urlImg": "https://cdn-images.dzcdn.net/images/artist/26bf3277dabe3f71cc3e039a722f6f5c/500x500-000000-80-0-0.jpg"
+    }
+  ]
+}
